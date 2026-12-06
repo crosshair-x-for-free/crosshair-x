@@ -1,0 +1,7 @@
+{
+  "reticle": "classic_dot_ring",
+  "centerDot": true,
+  "gapPx": 3,
+  "thicknessPx": 2,
+  "colorHex": "#00FF9C"
+}
